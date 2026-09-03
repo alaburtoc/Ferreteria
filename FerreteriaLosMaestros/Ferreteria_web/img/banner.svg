@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" width="100%" height="100%">
+  <defs>
+    <!-- Degradado de fondo corporativo -->
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0f172a"/>
+      <stop offset="50%" stop-color="#1e293b"/>
+      <stop offset="100%" stop-color="#0f172a"/>
+    </linearGradient>
+    
+    <!-- Degradado ámbar para acentos -->
+    <linearGradient id="amberGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#d97706"/>
+      <stop offset="100%" stop-color="#f59e0b"/>
+    </linearGradient>
+
+    <!-- Patrón de textura industrial de fondo -->
+    <pattern id="gridPattern" width="30" height="30" patternUnits="userSpaceOnUse">
+      <path d="M 30 0 L 0 0 0 30" fill="none" stroke="#ffffff" stroke-width="1" opacity="0.03"/>
+    </pattern>
+  </defs>
+
+  <!-- Fondo principal -->
+  <rect width="1200" height="300" fill="url(#bgGrad)"/>
+  <rect width="1200" height="300" fill="url(#gridPattern)"/>
+
+  <!-- Líneas decorativas en los bordes -->
+  <rect x="0" y="0" width="1200" height="4" fill="url(#amberGrad)"/>
+  <rect x="0" y="296" width="1200" height="4" fill="url(#amberGrad)"/>
+
+  <!-- Geometría decorativa derecha -->
+  <polygon points="1200,0 920,0 820,300 1200,300" fill="#d97706" opacity="0.08"/>
+  <circle cx="1050" cy="150" r="140" fill="#d97706" opacity="0.12"/>
+
+  <!-- Íconos de Herramientas Vectoriales (Derecha) -->
+  <g transform="translate(930, 80)" fill="none" stroke="#f59e0b" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" opacity="0.85">
+    <!-- Llave inglesa -->
+    <path d="M20 140 L80 80 M70 70 L90 90"/>
+    <circle cx="95" cy="65" r="18"/>
+    <!-- Martillo cruzado -->
+    <path d="M140 140 L80 80 M70 90 L90 70"/>
+    <rect x="110" y="45" width="35" height="20" rx="3" fill="#f59e0b"/>
+  </g>
+
+  <!-- Textos y Botón (Izquierda) -->
+  <g transform="translate(70, 0)">
+    <!-- Etiqueta superior -->
+    <rect x="0" y="60" width="190" height="26" rx="4" fill="url(#amberGrad)"/>
+    <text x="95" y="77" fill="#ffffff" font-family="'Segoe UI', Roboto, sans-serif" font-size="11" font-weight="800" text-anchor="middle" letter-spacing="1.5">CALIDAD GARANTIZADA</text>
+
+    <!-- Título Principal -->
+    <text x="0" y="135" fill="#ffffff" font-family="'Segoe UI', Roboto, sans-serif" font-size="36" font-weight="900" letter-spacing="1">DESCUBRE MÁS PRODUCTOS</text>
+
+    <!-- Subtítulo -->
+    <text x="0" y="172" fill="#94a3b8" font-family="'Segoe UI', Roboto, sans-serif" font-size="16" font-weight="500">Herramientas manuales, eléctricas y equipos para construcción</text>
+
+    <!-- Botón Promocional -->
+    <g transform="translate(0, 205)">
+      <rect width="180" height="42" rx="6" fill="url(#amberGrad)"/>
+      <text x="90" y="26" fill="#ffffff" font-family="'Segoe UI', Roboto, sans-serif" font-size="14" font-weight="700" text-anchor="middle">VER CATÁLOGO →</text>
+    </g>
+  </g>
+</svg>
