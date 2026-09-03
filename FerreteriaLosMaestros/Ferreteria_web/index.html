@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ferretería Los Maestros</title>
+    <link rel="stylesheet" href="/Ferreteria_web/css/style.css ">
+</head>
+<body>
+    <!-- Menú de navegación superior -->
+    <header class="header">
+        <div class="nav-container">
+            <!-- Logo -->
+            <a href="#" class="logo">
+                <img src="img/imglosmaestros.png" alt="Logo Ferretería Los Maestros" class="logo-img">
+            </a>
+
+            <!-- Barra de Búsqueda Central -->
+            <div class="search-box">
+                <input type="text" placeholder="¿Qué estas buscando?...">
+                <button type="button" aria-label="Buscar">
+                    <svg class="search-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <circle cx="11" cy="11" r="8"></circle>
+                        <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+                    </svg>
+                </button>
+            </div>
+
+            <!-- Enlaces de navegación -->
+            <nav class="nav-menu">
+                <ul class="nav-list">
+                    <li><a href="#inicio">Inicio</a></li>
+                    <li><a href="#catalogo">Catálogo</a></li>
+                    <li><a href="#pedidos">Mis Pedidos</a></li>
+                    <li><a href="#cuenta-corriente">Cuenta Corriente</a></li>
+                    <li><a href="#login" class="btn-login">Iniciar Sesión</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+    <!-- Banner Promocional SVG con Máscara Perfecta -->
+    <section class="banner-promocional">
+        <!-- Agregado style="display: block;" para quitar la línea negra inferior -->
+        <svg style="display: block;" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" width="100%" height="100%">
+          <defs>
+            <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+              <stop offset="0%" stop-color="#0f172a"/>
+              <stop offset="50%" stop-color="#1e293b"/>
+              <stop offset="100%" stop-color="#0f172a"/>
+            </linearGradient>
+            
+            <linearGradient id="amberGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+              <stop offset="0%" stop-color="#FCB601"/>
+              <stop offset="100%" stop-color="#f59e0b"/>
+            </linearGradient>
+
+            <pattern id="gridPattern" width="30" height="30" patternUnits="userSpaceOnUse">
+              <path d="M 30 0 L 0 0 0 30" fill="none" stroke="#ffffff" stroke-width="1" opacity="0.03"/>
+            </pattern>
+
+            <!-- DEGRADADO PARA LA MÁSCARA -->
+            <linearGradient id="maskGradient" x1="0%" y1="0%" x2="100%" y2="0%">
+              <stop offset="0%" stop-color="black" />
+              <stop offset="35%" stop-color="white" />
+            </linearGradient>
+
+            <!-- MÁSCARA SVG ajustada a tus medidas -->
+            <mask id="fadeMask">
+              <rect x="550" y="0" width="650" height="300" fill="url(#maskGradient)" />
+            </mask>
+          </defs>
+
+          <!-- Fondo base del banner -->
+          <rect width="1200" height="300" fill="url(#bgGrad)"/>
+          <rect width="1200" height="300" fill="url(#gridPattern)"/>
+
+          <!-- Tu imagen con la ruta absoluta y la máscara aplicada -->
+          <image href="img/foto2.png" x="550" y="0" width="650" height="300" preserveAspectRatio="xMidYMid slice" mask="url(#fadeMask)" />
+
+          <!-- Bordes dorados superior e inferior -->
+          <rect x="0" y="0" width="1200" height="4" fill="url(#amberGrad)"/>
+          <rect x="0" y="296" width="1200" height="4" fill="url(#amberGrad)"/>
+
+          <!-- Textos y botones flotantes a la izquierda -->
+          <g transform="translate(70, 0)">
+            <rect x="0" y="60" width="190" height="26" rx="4" fill="url(#amberGrad)"/>
+            <text x="95" y="77" fill="#ffffff" font-family="'Segoe UI', Roboto, sans-serif" font-size="11" font-weight="800" text-anchor="middle" letter-spacing="1.5">CALIDAD GARANTIZADA</text>
+
+            <text x="0" y="135" fill="#ffffff" font-family="'Segoe UI', Roboto, sans-serif" font-size="36" font-weight="900" letter-spacing="1">DESCUBRE MÁS PRODUCTOS</text>
+
+            <text x="0" y="172" fill="#94a3b8" font-family="'Segoe UI', Roboto, sans-serif" font-size="16" font-weight="500">Herramientas manuales, eléctricas y equipos para construcción</text>
+
+            <!-- Botón de Ver Catálogo Funcional -->
+            <a href="#catalogo" style="cursor: pointer;">
+                <g transform="translate(0, 205)">
+                  <rect width="180" height="42" rx="6" fill="url(#amberGrad)"/>
+                  <text x="90" y="26" fill="#ffffff" font-family="'Segoe UI', Roboto, sans-serif" font-size="14" font-weight="700" text-anchor="middle">VER CATÁLOGO →</text>
+                </g>
+            </a>
+          </g>
+        </svg>
+    </section>
+
+    <!-- Sección para la grilla de productos -->
+    <section class="productos-section" id="catalogo">
+        <div class="productos-container">
+            <h3 class="section-title">Productos Destacados</h3>
+            
+           <div class="productos-grid">
+                
+                <!-- Producto 1 -->
+                <div class="producto-card">
+                    <div class="producto-img">
+                        <img src="img/setherramientas.png" alt="Set de Herramientas">
+                    </div>
+                    <h4>Set de Herramientas</h4>
+                    <p class="precio">$29.990</p>
+                    <button class="btn-card">Ver Detalle</button>
+                </div>
+
+                <!-- Producto 2 -->
+                <div class="producto-card">
+                    <div class="producto-img">
+                        <img src="img/martillocarpintero.png" alt="Martillo Carpintero">
+                    </div>
+                    <h4>Martillo Carpintero Bauker</h4>
+                    <p class="precio">$8.500</p>
+                    <button class="btn-card">Ver Detalle</button>
+                </div>
+
+                <!-- Producto 3 -->
+                <div class="producto-card">
+                    <div class="producto-img">
+                        <img src="img/destornilladores.png" alt="Set Destornilladores Stanley">
+                    </div>
+                    <h4>Set 6 Destornilladores</h4>
+                    <p class="precio">$12.990</p>
+                    <button class="btn-card">Ver Detalle</button>
+                </div>
+
+                <!-- Producto 4 -->
+                <div class="producto-card">
+                    <div class="producto-img">
+                        <img src="img/serrucho.png" alt="Serrucho Profesional">
+                    </div>
+                    <h4>Serrucho Profesional</h4>
+                    <p class="precio">$15.490</p>
+                    <button class="btn-card">Ver Detalle</button>
+                </div>
+
+                <!-- Producto 5 -->
+                <div class="producto-card">
+                    <div class="producto-img">
+                        <img src="img/llaveajustable.png " alt="Llave Ajustable 12 pulgadas">
+                    </div>
+                    <h4>Llave Ajustable 12"</h4>
+                    <p class="precio">$9.990</p>
+                    <button class="btn-card">Ver Detalle</button>
+                </div>
+                
+                <!-- Producto 6 -->
+                <div class="producto-card">
+                    <div class="producto-img">
+                        <img src="img/caja.png" alt="Caja Organizadora">
+                    </div>
+                    <h4>Caja Organizadora Garmin</h4>
+                    <p class="precio">$25.000</p>
+                    <button class="btn-card">Ver Detalle</button>
+                </div>
+
+               <!-- Producto 7 -->
+                <div class="producto-card">
+                    <div class="producto-img">
+                        <img src="img/taladro.png" alt="Taladro Percutor">
+                    </div>
+                    <h4>Taladro Percutor Eléctrico 13 mm 900 W</h4>
+                    <p class="precio">$47.990</p>
+                    <button class="btn-card">Ver Detalle</button>
+                </div>
+                </div>
+            <!-- Fin productos-grid -->
+
+        </div>
+        <!-- Fin productos-container -->
+    </section>
+    <!-- Fin productos-section -->
+
+    </main>
+
+<footer class="footer">
+
+    <div class="footer-container">
+
+        <!-- Información de la empresa -->
+        <div class="footer-info">
+            <h3>Ferretería Los Maestros</h3>
+
+            <p>
+                Materiales de construcción, herramientas y artículos
+                de ferretería para particulares y profesionales.
+            </p>
+
+            <p>La Serena, Región de Coquimbo</p>
+        </div>
+
+
+        <!-- Navegación -->
+        <div class="footer-links">
+            <h4>Enlaces</h4>
+
+            <ul>
+                <li><a href="#inicio">Inicio</a></li>
+                <li><a href="#catalogo">Catálogo</a></li>
+                <li><a href="#pedidos">Mis Pedidos</a></li>
+                <li><a href="#cuenta-corriente">Cuenta Corriente</a></li>
+            </ul>
+        </div>
+
+
+        <!-- Atención -->
+        <div class="footer-contacto">
+            <h4>Contacto</h4>
+
+            <p>La Serena, Chile</p>
+
+            <p>
+                <a href="mailto:contacto@losmaestros.cl">
+                    contacto@losmaestros.cl
+                </a>
+            </p>
+
+            <p>
+                <a href="tel:+56510000000">
+                    +56 51 000 0000
+                </a>
+            </p>
+        </div>
+
+    </div>
+
+
+    <div class="footer-bottom">
+        <p>
+            &copy; 2026 Ferretería Los Maestros.
+            Todos los derechos reservados.
+        </p>
+    </div>
+
+</footer>
+
+   <script src="js/productos.js"></script>
+
+</body>
+</html>
