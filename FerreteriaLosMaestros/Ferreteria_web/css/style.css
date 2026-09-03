@@ -1,0 +1,280 @@
+/* ====================================================
+   1. RESET BÁSICO Y ESTILOS GENERALES
+   ==================================================== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Roboto, sans-serif;
+}
+
+body {
+    background-color: #f8fafc;
+    color: #1e293b;
+    line-height: 1.5;
+}
+
+/* ====================================================
+   2. HEADER Y NAVEGACIÓN SUPERIOR
+   ==================================================== */
+.header {
+    background-color: #0f172a;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.15);
+    border-bottom: 3px solid #FCB601;
+}
+
+.nav-container {
+    width: 100%;
+    max-width: 100%;
+    padding: 0.8rem 3rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+/* Logo */
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 0.6rem;
+    text-decoration: none;
+    color: #ffffff;
+}
+
+.logo-img {
+    height: 80px;
+    width: auto;
+    object-fit: contain;
+}
+
+.logo-text {
+    font-size: 1.2rem;
+    font-weight: 700;
+    letter-spacing: 0.5px;
+}
+
+/* Barra de Búsqueda Central */
+.search-box {
+    display: flex;
+    align-items: center;
+    flex: 1;
+    max-width: 450px;
+    margin: 0 2rem;
+    position: relative;
+}
+
+.search-box input {
+    width: 100%;
+    padding: 0.65rem 2.8rem 0.65rem 1.2rem;
+    border-radius: 25px;
+    border: 1px solid #334155;
+    background-color: #1e293b;
+    color: #ffffff;
+    font-size: 0.9rem;
+    outline: none;
+    transition: all 0.2s ease;
+}
+
+.search-box input::placeholder {
+    color: #94a3b8;
+}
+
+.search-box input:focus {
+    border-color: #FCB601;
+    box-shadow: 0 0 0 3px rgba(252, 182, 1, 0.2);
+    background-color: #0f172a;
+}
+
+.search-box button {
+    position: absolute;
+    right: 12px;
+    background: transparent;
+    border: none;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.search-icon {
+    width: 18px;
+    height: 18px;
+    stroke: #94a3b8;
+    transition: stroke 0.2s ease;
+}
+
+.search-box button:hover .search-icon {
+    stroke: #FCB601;
+}
+
+/* Menú de Enlaces */
+.nav-list {
+    display: flex;
+    align-items: center;
+    list-style: none;
+    gap: 1.5rem;
+}
+
+.nav-list a {
+    color: #cbd5e1;
+    text-decoration: none;
+    font-size: 0.95rem;
+    font-weight: 500;
+    transition: color 0.2s ease;
+}
+
+.nav-list a:hover {
+    color: #FCB601;
+}
+
+/* Botón de Inicio de Sesión */
+.btn-login {
+    background-color: #FCB601;
+    color: #ffffff !important;
+    padding: 0.5rem 1rem;
+    border-radius: 6px;
+    font-weight: 600 !important;
+    transition: background-color 0.2s ease !important;
+}
+
+.btn-login:hover {
+    background-color: #c48e04;
+}
+
+/* ====================================================
+   3. BANNER PROMOCIONAL SVG (AJUSTE AUTORESPONSIVO)
+   ==================================================== */
+.banner-promocional {
+    width: 100%;
+    height: auto;
+    display: block;
+    overflow: hidden;
+    background-color: #0f172a;
+}
+
+.banner-img {
+    width: 100%;
+    height: auto;
+    display: block;
+    object-fit: contain;
+}
+
+.banner-promocional svg {
+    display: block;
+}
+
+/* ====================================================
+   4. SECCIÓN Y TARJETAS DE PRODUCTOS
+   ==================================================== */
+.productos-section {
+    max-width: 1280px;
+    margin: 3rem auto;
+    padding: 0 2rem;
+}
+
+.section-title {
+    font-size: 1.6rem;
+    color: #0f172a;
+    margin-bottom: 1.5rem;
+    font-weight: 700;
+}
+
+.productos-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+    gap: 1.5rem;
+}
+
+.producto-card {
+    background: #ffffff;
+    border: 1px solid #e2e8f0;
+    border-radius: 10px;
+    padding: 1.5rem;
+    text-align: center;
+    box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.05);
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+    display: flex;
+    flex-direction: column;
+    height: 100%; /* Asegura que la tarjeta ocupe todo el alto disponible en su fila */
+}
+
+.producto-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1);
+}
+
+.producto-img {
+    font-size: 2.5rem;
+    margin-bottom: 0.8rem;
+}
+
+.producto-card h4 {
+    color: #0f172a;
+    font-size: 1.1rem;
+    margin-bottom: 0.4rem;
+}
+
+.precio {
+    color: #d97706;
+    font-weight: 800;
+    font-size: 1.25rem;
+    margin-bottom: 1rem;
+}
+
+.btn-card {
+    width: 100%;
+    background-color: #0f172a;
+    color: #ffffff;
+    border: none;
+    padding: 0.65rem;
+    border-radius: 6px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background-color 0.2s ease;
+    margin-top: auto; /* ¡Este es el truco! Empuja el botón hacia el fondo de la tarjeta */
+}
+
+.btn-card:hover {
+    background-color: #FCB601;
+    color: #0f172a;
+}
+
+/* ====================================================
+   5. ADAPTACIÓN RESPONSIVA (TABLETS Y MÓVILES)
+   ==================================================== */
+@media (max-width: 900px) {
+    .nav-container {
+        flex-direction: column;
+        gap: 1rem;
+        padding: 1rem 1.5rem;
+    }
+
+    .search-box {
+        margin: 0;
+        width: 100%;
+        max-width: 100%;
+    }
+
+    .nav-list {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 1rem;
+    }
+}
+
+/* Ajustes para las imágenes del catálogo */
+.producto-img img {
+    width: 100%;
+    height: 150px; /* Puedes cambiar este valor si las quieres más altas o bajas */
+    object-fit: contain; /* Evita que la imagen se deforme. Puedes usar 'cover' si prefieres que llene todo el espacio */
+    border-radius: 8px; /* Le da un borde redondeado suave */
+    transition: transform 0.3s ease; /* Efecto suave al pasar el mouse */
+}
+
+/* Efecto opcional: Que la imagen haga zoom al pasar el ratón */
+.producto-card:hover .producto-img img {
+    transform: scale(1.10);
+}

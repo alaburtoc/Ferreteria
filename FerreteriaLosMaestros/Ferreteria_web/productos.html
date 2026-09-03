@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Productos | Ferretería Los Maestros</title>
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+
+<body>
+ <header>
+        <nav>
+            <a href="index.html">Inicio</a>
+            <a href="productos.html">Productos</a>
+            <a href="carrito.html">
+                Carrito (<span id="cantidadCarrito">0</span>)
+            </a>
+        </nav>
+    </header>
+
+
+    <!-- Main -->
+<section class="catalogo">
+
+            <h1>Catálogo de productos</h1>
+
+            <!-- Buscador -->
+            <div class="filtros">
+
+                <label for="buscador">
+                    Buscar producto
+                </label>
+
+                <input
+                    type="text"
+                    id="buscador"
+                    placeholder="Ej: martillo"
+                >
+
+
+                <label for="categoria">
+                    Categoría
+                </label>
+
+                <select id="categoria">
+
+                    <option value="todos">
+                        Todas
+                    </option>
+
+                    <option value="Herramientas manuales">
+                        Herramientas manuales
+                    </option>
+
+                    <option value="Herramientas eléctricas">
+                        Herramientas eléctricas
+                    </option>
+
+                </select>
+
+            </div>
+
+
+            <!-- Aquí JavaScript pondrá los productos -->
+            <div
+                class="productos-grid"
+                id="contenedorProductos"
+            >
+            </div>
+
+        </section>
+
+    </main>
+
+
+<!-- Main -->
+<footer>
+        <p>
+            &copy; 2026 Ferretería Los Maestros
+        </p>
+    </footer>
+
+    <script src="js/productos.js"></script>
+
+</body>
+</html>
